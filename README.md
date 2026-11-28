@@ -2,7 +2,7 @@
 
 Exploratory analysis of the nutrient content of ~7,800 generic foods to support customers' dietary needs: what drives calories, which food groups are most nutrient-dense, and which foods fit specific diet goals.
 
-**🔗 Interactive dashboard (Tableau Public):** [View dashboard](https://public.tableau.com:9443/views/FoodNutrientAnalysisUSDAFoodDataCentral/Overview?:language=en-US&:sid=&:display_count=n&:origin=viz_share_link)
+**🔗 Interactive dashboard (Tableau Public):** [View dashboard](https://public.tableau.com/app/profile/ietisha.rathod/viz/FoodNutrientAnalysisUSDAFoodDataCentral/Overview)
 **🔗 Full notebook (Kaggle):** [View notebook](https://www.kaggle.com/code/ietisha/food-nutrient-analysis)
 
 ![Dashboard](dashboard.png)
